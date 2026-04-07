@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+
+# Local tooling
+.claude/
+.superpowers/
+.vscode/
+.idea/
+
+# Temp files
+tmp/
+
+# Local docs / prototypes
+/docs/
+/prototype/
+/tech_design.md
+/*需求文档*.png
+
+# Raw local data files
+/pharmcube2harbour_*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Backend local runtime
+/backend/.env
+/backend/.venv/
+/backend/apex.db
+/backend/data_archive/
+/backend/data_exports/
+
+# Frontend build artifacts
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# Logs
+*.log
